@@ -1,0 +1,3 @@
+region       = "ap-south-1"
+bucket_name  = "replace-with-a-globally-unique-name"
+bucket_count = 2
